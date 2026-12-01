@@ -1,19 +1,30 @@
-# 📊 Лабораторные работы по курсу "Программирование и обработка данных на Python"  
-**Университет ИТМО, 1 курс, 2 семестр**  
-*Лектор: Казанцев Даниил Владимирович*
+# Лабораторные работы по программированию на Python
 
----
+Материалы курса «Программирование и обработка данных на Python» (ИТМО):
 
-## 🧪 Список лабораторных работ
+1. [Анализ велопроката в Сеуле с NumPy](lab-01-seoul-bike-sharing-numpy/README.md)
+2. [Анализ временных рядов велопроката](lab-02-seoul-bike-sharing-time-series/README.md)
+3. [Подготовка данных Stack Overflow](lab-03-stack-overflow-data-preparation/README.md)
+4. [Поиск BM25 по Stack Overflow](lab-04-stack-overflow-bm25-search/README.md)
+5. [Векторный поиск по Stack Overflow](lab-05-stack-overflow-vector-search/README.md)
+6. [RAG-система с Gemini](lab-06-stack-overflow-rag-gemini/README.md)
 
-### [Лаба 1: Анализ велопроката в Сеуле (NumPy)](./lab-01-seoul-bike-sharing-numpy/README.md)
-### [Лаба 2: Анализ велопроката в Сеуле (временные ряды)](./lab-02-seoul-bike-sharing-time-series/README.md)
-### [Лаба 3: Stack Overflow (подготовка данных)](./lab-03-stack-overflow-data-preparation/README.md)
-### [Лаба 4: Stack Overflow (поиск BM25)](./lab-04-stack-overflow-bm25-search/README.md)
-### [Лаба 5: Stack Overflow (векторный поиск)](./lab-05-stack-overflow-vector-search/README.md)
-### [Лаба 6: Stack Overflow (RAG и Gemini)](./lab-06-stack-overflow-rag-gemini/README.md)
+## Структура проекта
 
+```text
+data/                       # локальные данные, результаты и секреты (не входят в Git)
+lab-01-.../
+  README.md
+  notebooks/
+    lab-01.ipynb
+...
+```
 
+Для всех ноутбуков используется общий каталог `data/` в корне репозитория.
+Датасеты и результаты не хранятся в Git: положите файлы, перечисленные в README
+соответствующей работы, в этот каталог. Ноутбуки запускайте из корня репозитория,
+чтобы относительные пути работали одинаково.
 
-
-
+Для запуска ноутбуков установите Jupyter и зависимости, указанные в README
+нужной лабораторной работы. Некоторые исходные датасеты необходимо получить
+отдельно; они не включены в репозиторий.

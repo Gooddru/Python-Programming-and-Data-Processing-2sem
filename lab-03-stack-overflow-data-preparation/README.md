@@ -1,4 +1,4 @@
-# Лабораторная работа 3
+# Лабораторная работа 3. Подготовка данных Stack Overflow
 
 Подготовка данных Stack Overflow для поиска по вопросам и ответам.
 
@@ -9,8 +9,13 @@
 - обработка текста и токенизация;
 - построение базового индекса для поиска.
 
-## Решение
+## Запуск
 
-[Открыть ноутбук](notebooks/lab-03.ipynb)
+[Открыть ноутбук](notebooks/lab-03.ipynb). Перед запуском из корня репозитория
+поместите `Tags.csv`, `Questions.csv` и `Answers.csv` в каталог `data/`.
 
-Для запуска нужны `Tags.csv`, `Questions.csv` и `Answers.csv`, а также Pandas, BeautifulSoup и spaCy.
+Ноутбук сохраняет `df_full.csv` и подготовленный `clear.csv` в `data/`.
+Последний файл используется в лабораторных работах 4 и 5.
+
+Зависимости: NumPy, Pandas, Matplotlib, BeautifulSoup и spaCy. Для spaCy также
+скачайте английскую модель командой `python -m spacy download en_core_web_sm`.

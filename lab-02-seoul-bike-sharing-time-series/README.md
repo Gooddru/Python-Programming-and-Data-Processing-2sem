@@ -1,4 +1,4 @@
-# Лабораторная работа 2
+# Лабораторная работа 2. Анализ временных рядов велопроката
 
 Расширенный анализ временных рядов проката велосипедов в Сеуле.
 
@@ -9,8 +9,11 @@
 - объединение и очистка данных;
 - сводные таблицы, отчёты и визуализация.
 
-## Решение
+## Запуск
 
-[Открыть ноутбук](notebooks/lab-02.ipynb)
+[Открыть ноутбук](notebooks/lab-02.ipynb). Перед запуском из корня репозитория
+поместите в каталог `data/` файлы `SeoulBikeData.csv`, `holiday_data.csv`,
+`synthetic_users.csv`, `synthetic_stations.csv` и `synthetic_rentals.csv`.
 
-Для запуска нужен файл `SeoulBikeData.csv` и окружение Python с Pandas, NumPy, Matplotlib и Seaborn.
+Зависимости: Pandas, NumPy, Matplotlib, Seaborn, Plotly, scikit-learn и
+ipywidgets.

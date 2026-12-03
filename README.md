@@ -7,12 +7,16 @@
 *Лектор: Казанцев Даниил Владимирович*  
 *Практик: Макунина Арина Артуровна*
 
-1. [Анализ велопроката в Сеуле с NumPy](lab-01-seoul-bike-sharing-numpy/README.md)
-2. [Анализ временных рядов велопроката](lab-02-seoul-bike-sharing-time-series/README.md)
-3. [Подготовка данных Stack Overflow](lab-03-stack-overflow-data-preparation/README.md)
-4. [Поиск BM25 по Stack Overflow](lab-04-stack-overflow-bm25-search/README.md)
-5. [Векторный поиск по Stack Overflow](lab-05-stack-overflow-vector-search/README.md)
-6. [RAG-система с Gemini](lab-06-stack-overflow-rag-gemini/README.md)
+## Работы
+
+| № | Тема | Каталог |
+|---|---|---|
+| 1 | Анализ велопроката в Сеуле с NumPy | [lab-01-seoul-bike-sharing-numpy](./lab-01-seoul-bike-sharing-numpy/) |
+| 2 | Анализ временных рядов велопроката | [lab-02-seoul-bike-sharing-time-series](./lab-02-seoul-bike-sharing-time-series/) |
+| 3 | Подготовка данных Stack Overflow | [lab-03-stack-overflow-data-preparation](./lab-03-stack-overflow-data-preparation/) |
+| 4 | Поиск BM25 по Stack Overflow | [lab-04-stack-overflow-bm25-search](./lab-04-stack-overflow-bm25-search/) |
+| 5 | Векторный поиск по Stack Overflow | [lab-05-stack-overflow-vector-search](./lab-05-stack-overflow-vector-search/) |
+| 6 | RAG-система с Gemini | [lab-06-stack-overflow-rag-gemini](./lab-06-stack-overflow-rag-gemini/) |
 
 ## Структура проекта
 
